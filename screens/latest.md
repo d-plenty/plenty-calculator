@@ -1,9 +1,9 @@
 # screens: cancelled
 
-- commit: 9f543f58c1f5b7679b8d99c33c8b7737883152f6
+- commit: c991c008423742b49481bcd5a6087ccc7b49b131
 - ref: main
-- run: https://github.com/d-plenty/plenty-calculator/actions/runs/47112015898
-- time: 2026-12-03T13:19:58Z
+- run: https://github.com/d-plenty/plenty-calculator/actions/runs/47114570855
+- time: 2026-12-03T13:30:32Z
 
 ## Errors
 ```
@@ -117,7 +117,7 @@ w: file:///home/runner/work/plenty-calculator/plenty-calculator/app/src/main/kot
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796303455008.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796304070826.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-calculator/plenty-calculator/build/reports/problems/problems-report.html
 
@@ -127,7 +127,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 1m 49s
+BUILD SUCCESSFUL in 2m 30s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 ```
