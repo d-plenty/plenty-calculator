@@ -1,15 +1,19 @@
 # screens: success
 
-- commit: 9e5f1cb4d34fd7d024dfe5559cbab4790f373be3
+- commit: 3d050984c3bccc046876dd33e39bddee3b9b83c0
 - ref: main
-- run: https://github.com/plentysoftware/plenty-calculator/actions/runs/47248447131
-- time: 2026-12-04T02:28:19Z
+- run: https://github.com/plentysoftware/plenty-calculator/actions/runs/47252372500
+- time: 2026-12-04T03:17:08Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+w: file:///home/runner/work/plenty-calculator/plenty-calculator/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/LocalContactsHelper.kt:21:97 Unchecked cast of 'MutableList<Contact?>' to 'ArrayList<Contact>'.
+w: file:///home/runner/work/plenty-calculator/plenty-calculator/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/LocalContactsHelper.kt:78:46 'static fun getBitmap(p0: ContentResolver!, p1: Uri!): Bitmap!' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calculator/plenty-calculator/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/LocalContactsHelper.kt:150:67 Unchecked cast of 'MutableList<Long?>' to 'ArrayList<Long>'.
+w: file:///home/runner/work/plenty-calculator/plenty-calculator/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/MyContextWrapper.kt:25:26 'constructor(p0: String!): Locale' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-calculator/plenty-calculator/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/MyContextWrapper.kt:38:71 'field locale: Locale!' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-calculator/plenty-calculator/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/MyContextWrapper.kt:44:16 'field locale: Locale!' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-calculator/plenty-calculator/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/SimpleContactsHelper.kt:333:38 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
@@ -75,7 +79,7 @@ w: file:///home/runner/work/plenty-calculator/plenty-calculator/app/src/main/kot
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796349853721.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796351570604.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-calculator/plenty-calculator/build/reports/problems/problems-report.html
 
@@ -85,7 +89,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 1m 46s
+BUILD SUCCESSFUL in 1m 36s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 
@@ -94,9 +98,7 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 - light: main screen: opened ( )
 - light: tab 4: opened AC
 - light: tab 1: opened AC
-- light: tab 2: opened AC
 - light: tab 3: opened AC
-- light: tab +: opened AC
 - light: tab .: opened AC
 - Settings > Numbers and keys, Degrees: opened a new screen or dialog
 - Settings > Make it yours: opened a new screen or dialog
@@ -113,9 +115,7 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 - dark: main screen: opened ( )
 - dark: tab 4: opened AC
 - dark: tab 1: opened AC
-- dark: tab 2: opened AC
 - dark: tab 3: opened AC
-- dark: tab +: opened AC
 - dark: tab .: opened AC
 - Settings > Numbers and keys, Degrees: opened a new screen or dialog
 - Settings > Make it yours: opened a new screen or dialog
