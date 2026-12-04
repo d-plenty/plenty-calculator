@@ -16,127 +16,118 @@ light: first open 2
 ![light: first open 3](shots/003-light-first-open-3.png)  
 light: first open 3
 
-![light: first open 4](shots/004-light-first-open-4.png)  
-light: first open 4
-
-![light: first open 5](shots/005-light-first-open-5.png)  
-light: first open 5
-
-![light: first open 6](shots/006-light-first-open-6.png)  
-light: first open 6
-
-![light: main screen](shots/007-light-main-screen.png)  
+![light: main screen](shots/004-light-main-screen.png)  
 light: main screen
 
-![light: main screen: √](shots/008-light-main-screen.png)  
+![light: main screen: √](shots/005-light-main-screen.png)  
 light: main screen: √
 
 - light: main screen: opened √
 
-![light: main screen: √ > 2nd (changed)](shots/009-light-main-screen-2nd-changed.png)  
+![light: main screen: √ > 2nd (changed)](shots/006-light-main-screen-2nd-changed.png)  
 light: main screen: √ > 2nd (changed)
 
-![light: top bar 2nd](shots/010-light-top-bar-2nd.png)  
+![light: top bar 2nd](shots/007-light-top-bar-2nd.png)  
 light: top bar 2nd
 
-![light: top bar Deg](shots/011-light-top-bar-deg.png)  
+![light: top bar Deg](shots/008-light-top-bar-deg.png)  
 light: top bar Deg
 
-![light: top bar sin](shots/012-light-top-bar-sin.png)  
+![light: top bar sin](shots/009-light-top-bar-sin.png)  
 light: top bar sin
 
-![light: top bar cos](shots/013-light-top-bar-cos.png)  
+![light: top bar cos](shots/010-light-top-bar-cos.png)  
 light: top bar cos
 
-![light: top bar tan](shots/014-light-top-bar-tan.png)  
+![light: top bar tan](shots/011-light-top-bar-tan.png)  
 light: top bar tan
 
-![light: top bar AC](shots/015-light-top-bar-ac.png)  
+![light: top bar AC](shots/012-light-top-bar-ac.png)  
 light: top bar AC
 
-![light: top bar ( )](shots/016-light-top-bar.png)  
+![light: top bar ( )](shots/013-light-top-bar.png)  
 light: top bar ( )
 
-![light: top bar History](shots/017-light-top-bar-history.png)  
+![light: top bar History](shots/014-light-top-bar-history.png)  
 light: top bar History
 
-![light: top bar log](shots/018-light-top-bar-log.png)  
+![light: top bar log](shots/015-light-top-bar-log.png)  
 light: top bar log
 
-![light: top bar ln](shots/019-light-top-bar-ln.png)  
+![light: top bar ln](shots/016-light-top-bar-ln.png)  
 light: top bar ln
 
-![light: top bar (](shots/020-light-top-bar.png)  
+![light: top bar (](shots/017-light-top-bar.png)  
 light: top bar (
 
-![light: top bar )](shots/021-light-top-bar.png)  
+![light: top bar )](shots/018-light-top-bar.png)  
 light: top bar )
 
-![light: top bar 7](shots/022-light-top-bar-7.png)  
+![light: top bar 7](shots/019-light-top-bar-7.png)  
 light: top bar 7
 
-![light: top bar 8](shots/023-light-top-bar-8.png)  
+![light: top bar 8](shots/020-light-top-bar-8.png)  
 light: top bar 8
 
-![light: top bar 9](shots/024-light-top-bar-9.png)  
+![light: top bar 9](shots/021-light-top-bar-9.png)  
 light: top bar 9
 
-![light: top bar ×](shots/025-light-top-bar.png)  
+![light: top bar ×](shots/022-light-top-bar.png)  
 light: top bar ×
 
-![light: top bar √](shots/026-light-top-bar.png)  
+![light: top bar √](shots/023-light-top-bar.png)  
 light: top bar √
 
-![light: top bar π](shots/027-light-top-bar.png)  
+![light: top bar π](shots/024-light-top-bar.png)  
 light: top bar π
 
-![light: top bar e](shots/028-light-top-bar-e.png)  
+![light: top bar e](shots/025-light-top-bar-e.png)  
 light: top bar e
 
-![light: top bar !](shots/029-light-top-bar.png)  
+![light: top bar !](shots/026-light-top-bar.png)  
 light: top bar !
 
-![light: top bar 4](shots/030-light-top-bar-4.png)  
+![light: top bar 4](shots/027-light-top-bar-4.png)  
 light: top bar 4
 
-![light: top bar 5](shots/031-light-top-bar-5.png)  
+![light: top bar 5](shots/028-light-top-bar-5.png)  
 light: top bar 5
 
-![light: top bar 6](shots/032-light-top-bar-6.png)  
+![light: top bar 6](shots/029-light-top-bar-6.png)  
 light: top bar 6
 
-![light: top bar −](shots/033-light-top-bar.png)  
+![light: top bar −](shots/030-light-top-bar.png)  
 light: top bar −
 
-![light: settings](shots/034-light-settings.png)  
+![light: settings](shots/031-light-settings.png)  
 light: settings
 
-![Settings > Numbers and keys, Radians](shots/035-settings-numbers-and-keys-radians.png)  
+![Settings > Numbers and keys, Radians](shots/032-settings-numbers-and-keys-radians.png)  
 Settings > Numbers and keys, Radians
 
 - Settings > Numbers and keys, Radians: opened a new screen or dialog
 
-![Settings > Make it yours](shots/036-settings-make-it-yours.png)  
+![Settings > Make it yours](shots/033-settings-make-it-yours.png)  
 Settings > Make it yours
 
 - Settings > Make it yours: opened a new screen or dialog
 
-![Settings > Accessibility](shots/037-settings-accessibility.png)  
+![Settings > Accessibility](shots/034-settings-accessibility.png)  
 Settings > Accessibility
 
 - Settings > Accessibility: opened a new screen or dialog
 
-![Settings > Language and region](shots/038-settings-language-and-region.png)  
+![Settings > Language and region](shots/035-settings-language-and-region.png)  
 Settings > Language and region
 
 - Settings > Language and region: opened a new screen or dialog
 
-![Settings > Your data](shots/039-settings-your-data.png)  
+![Settings > Your data](shots/036-settings-your-data.png)  
 Settings > Your data
 
 - Settings > Your data: opened a new screen or dialog
 
-![Settings > Privacy and security](shots/040-settings-privacy-and-security.png)  
+![Settings > Privacy and security](shots/037-settings-privacy-and-security.png)  
 Settings > Privacy and security
 
 - Settings > Privacy and security: opened a new screen or dialog
@@ -145,14 +136,23 @@ Settings > Privacy and security
 ## dark
 
 
-![dark: first open 1](shots/041-dark-first-open-1.png)  
+![dark: first open 1](shots/038-dark-first-open-1.png)  
 dark: first open 1
 
-![dark: first open 2](shots/042-dark-first-open-2.png)  
+![dark: first open 2](shots/039-dark-first-open-2.png)  
 dark: first open 2
 
-![dark: first open 3](shots/043-dark-first-open-3.png)  
+![dark: first open 3](shots/040-dark-first-open-3.png)  
 dark: first open 3
+
+![dark: first open 4](shots/041-dark-first-open-4.png)  
+dark: first open 4
+
+![dark: first open 5](shots/042-dark-first-open-5.png)  
+dark: first open 5
+
+![dark: first open 6](shots/043-dark-first-open-6.png)  
+dark: first open 6
 
 ![dark: main screen](shots/044-dark-main-screen.png)  
 dark: main screen
