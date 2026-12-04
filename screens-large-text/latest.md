@@ -1,57 +1,57 @@
 # screens-large-text: success
 
-- commit: 3d050984c3bccc046876dd33e39bddee3b9b83c0
+- commit: 8f1e72e88cf82239f8e4aa3a1bc808d2ead3d017
 - ref: main
-- run: https://github.com/plentysoftware/plenty-calculator/actions/runs/47252372500
-- time: 2026-12-04T02:57:54Z
+- run: https://github.com/plentysoftware/plenty-calculator/actions/runs/47339452546
+- time: 2026-12-04T13:59:07Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+> Task :app:compileFossDebugJavaWithJavac
+> Task :app:compressFossDebugJavaRes
+> Task :app:mergeFossDebugJavaResource
+> Task :app:dexBuilderFossDebug
+> Task :app:mergeProjectDexFossDebug
+> Task :app:mergeLibDexFossDebug
+> Task :app:packageFossDebug
+> Task :app:createFossDebugApkListingFileRedirect
+> Task :app:assembleFossDebug
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796390534984.json
 
-BUILD SUCCESSFUL in 2m 19s
+[Incubating] Problems report is available at: file:///home/runner/work/plenty-calculator/plenty-calculator/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 2m 31s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 
 ## light
 
-- light: main screen: opened ( )
-- light: tab 4: opened AC
 - light: tab 1: opened AC
-- light: tab 2: opened AC
-- light: tab 3: opened AC
-- light: tab +: opened AC
-- light: tab .: opened AC
 - Settings > Numbers and keys, Degrees: opened a new screen or dialog
-- Settings > Make it yours: opened a new screen or dialog
-- Settings > Accessibility: opened a new screen or dialog
-- Settings > Language and region: opened a new screen or dialog
-- Settings > Your data: opened a new screen or dialog
-- Settings > Privacy and security: opened a new screen or dialog
-- Settings > Advanced: opened a new screen or dialog
-- Settings > Help: opened another app (com.android.chrome)
-- Settings > About: opened a new screen or dialog
+- Settings > Angles, Degrees: opened a new screen or dialog
+- Settings > About Angles: opened a new screen or dialog
 
 ## dark
 
 - dark: main screen: opened ( )
 - dark: tab 4: opened AC
 - dark: tab 1: opened AC
-- dark: tab 2: opened AC
 - dark: tab 3: opened AC
-- dark: tab +: opened AC
 - dark: tab .: opened AC
 - Settings > Numbers and keys, Degrees: opened a new screen or dialog
-- Settings > Make it yours: opened a new screen or dialog
-- Settings > Accessibility: opened a new screen or dialog
-- Settings > Language and region: opened a new screen or dialog
-- Settings > Your data: opened a new screen or dialog
-- Settings > Privacy and security: opened a new screen or dialog
-- Settings > Advanced: opened a new screen or dialog
-- Settings > Help: opened another app (com.android.chrome)
-- Settings > About: opened a new screen or dialog
+- Settings > Angles, Degrees: opened a new screen or dialog
+- Settings > About Angles: opened a new screen or dialog
+- Settings > Decimal places, Auto: opened a new screen or dialog
+- Settings > About Decimal places: opened a new screen or dialog
 
 ## The icon on the home screen
 
