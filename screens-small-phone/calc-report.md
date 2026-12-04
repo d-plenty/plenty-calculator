@@ -19,8 +19,10 @@ None found.
 
 ## Turned on its side mid-sum
 
+- ok: the screen really turned sideways
 - ok: the sum is still there after turning sideways
 - ok: its answer still shows as you type, sideways
+- ok: the screen turned back upright
 - ok: the sum is still there after turning back
 
 ## Killed in the background
