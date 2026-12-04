@@ -1,9 +1,9 @@
 # screens-small-phone: success
 
-- commit: 9e5f1cb4d34fd7d024dfe5559cbab4790f373be3
+- commit: 3d050984c3bccc046876dd33e39bddee3b9b83c0
 - ref: main
-- run: https://github.com/plentysoftware/plenty-calculator/actions/runs/47248447131
-- time: 2026-12-04T02:17:52Z
+- run: https://github.com/plentysoftware/plenty-calculator/actions/runs/47252372500
+- time: 2026-12-04T02:45:50Z
 
 ## Errors
 ```
@@ -23,7 +23,7 @@ w: file:///home/runner/work/plenty-calculator/plenty-calculator/app/src/main/kot
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796349870121.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796351575564.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-calculator/plenty-calculator/build/reports/problems/problems-report.html
 
@@ -33,7 +33,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 2m 23s
+BUILD SUCCESSFUL in 2m 6s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 
@@ -96,7 +96,7 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 - ok: the screen really turned
 - ok: the sum is still there after turning sideways
 - ok: its answer still shows as you type, sideways
-- PROBLEM: sideways, history opens all the way and shows the sums
+- ok: sideways, history opens all the way and shows the newest sum
 - ok: sideways, Settings opens
 - ok: the screen turned back
 - ok: the sum is still there after turning back
@@ -129,5 +129,5 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 
 - ok: still working after 320 key presses
 - ok: no crash
-1 problems
+0 problems
 ```
