@@ -1,9 +1,9 @@
 # screens-large-text: success
 
-- commit: 9e5f1cb4d34fd7d024dfe5559cbab4790f373be3
+- commit: 3d050984c3bccc046876dd33e39bddee3b9b83c0
 - ref: main
-- run: https://github.com/plentysoftware/plenty-calculator/actions/runs/47248447131
-- time: 2026-12-04T02:31:11Z
+- run: https://github.com/plentysoftware/plenty-calculator/actions/runs/47252372500
+- time: 2026-12-04T02:57:54Z
 
 ## Errors
 ```
@@ -11,7 +11,7 @@
 ## End of the log
 ```
 
-BUILD SUCCESSFUL in 2m 20s
+BUILD SUCCESSFUL in 2m 19s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 
@@ -96,7 +96,7 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 - ok: the screen really turned
 - ok: the sum is still there after turning sideways
 - ok: its answer still shows as you type, sideways
-- PROBLEM: sideways, history opens all the way and shows the sums
+- ok: sideways, history opens all the way and shows the newest sum
 - ok: sideways, Settings opens
 - ok: the screen turned back
 - ok: the sum is still there after turning back
@@ -129,5 +129,5 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 
 - ok: still working after 320 key presses
 - ok: no crash
-1 problems
+0 problems
 ```
