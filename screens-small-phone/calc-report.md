@@ -2,7 +2,7 @@
 
 ## Problems
 
-None found.
+- sideways, history opens all the way and shows the sums
 
 
 ## Sums
@@ -19,10 +19,12 @@ None found.
 
 ## Turned on its side mid-sum
 
-- ok: the screen really turned sideways
+- ok: the screen really turned
 - ok: the sum is still there after turning sideways
 - ok: its answer still shows as you type, sideways
-- ok: the screen turned back upright
+- PROBLEM: sideways, history opens all the way and shows the sums
+- ok: sideways, Settings opens
+- ok: the screen turned back
 - ok: the sum is still there after turning back
 
 ## Killed in the background
