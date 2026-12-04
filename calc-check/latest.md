@@ -1,9 +1,9 @@
 # calc-check: success
 
-- commit: 9e5f1cb4d34fd7d024dfe5559cbab4790f373be3
+- commit: 3d050984c3bccc046876dd33e39bddee3b9b83c0
 - ref: main
-- run: https://github.com/plentysoftware/plenty-calculator/actions/runs/47248447131
-- time: 2026-12-04T02:28:24Z
+- run: https://github.com/plentysoftware/plenty-calculator/actions/runs/47252372500
+- time: 2026-12-04T03:17:15Z
 
 ## Errors
 ```
@@ -50,7 +50,7 @@
 - ok: the screen really turned
 - ok: the sum is still there after turning sideways
 - ok: its answer still shows as you type, sideways
-- ok: sideways, history opens all the way and shows the sums
+- ok: sideways, history opens all the way and shows the newest sum
 - ok: sideways, Settings opens
 - ok: the screen turned back
 - ok: the sum is still there after turning back
