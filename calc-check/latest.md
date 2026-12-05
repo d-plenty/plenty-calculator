@@ -1,9 +1,9 @@
 # calc-check: success
 
-- commit: 8f1e72e88cf82239f8e4aa3a1bc808d2ead3d017
+- commit: 792591aa38a1fb2fc315b98381fcff0817811c9d
 - ref: main
-- run: https://github.com/plentysoftware/plenty-calculator/actions/runs/47339452546
-- time: 2026-12-04T13:43:40Z
+- run: https://github.com/plentysoftware/plenty-calculator/actions/runs/47450302078
+- time: 2026-12-05T00:19:51Z
 
 ## Errors
 ```
