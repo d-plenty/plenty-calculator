@@ -1,47 +1,47 @@
 # screens-large-text: success
 
-- commit: 792591aa38a1fb2fc315b98381fcff0817811c9d
+- commit: b0674d11697b60418e1b28eae07767f6c61eb20b
 - ref: main
-- run: https://github.com/plentysoftware/plenty-calculator/actions/runs/47450302078
-- time: 2026-12-05T00:30:29Z
+- run: https://github.com/plentysoftware/plenty-calculator/actions/runs/47495632535
+- time: 2026-12-05T08:11:07Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-/home/runner/work/plenty-calculator/plenty-calculator/plenty-apps/tools/screens.py:284: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
-  tap(find(name) or n)          # change it back
-/home/runner/work/plenty-calculator/plenty-calculator/plenty-apps/tools/screens.py:284: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
-  tap(find(name) or n)          # change it back
-/home/runner/work/plenty-calculator/plenty-calculator/plenty-apps/tools/screens.py:284: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
-  tap(find(name) or n)          # change it back
-/home/runner/work/plenty-calculator/plenty-calculator/plenty-apps/tools/screens.py:284: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
-  tap(find(name) or n)          # change it back
+
+BUILD SUCCESSFUL in 2m 21s
+62 actionable tasks: 62 executed
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 
 ## light
 
+- light: main screen: opened ( )
+- light: tab 4: opened AC
 - light: tab 1: opened AC
+- light: tab 2: opened AC
+- light: tab 3: opened AC
+- light: tab +: opened AC
+- light: tab .: opened AC
 - Settings > Numbers and keys, Degrees: opened a new screen or dialog
-- Settings > Angles, Degrees: opened a new screen or dialog
-- Settings > About Angles: opened a new screen or dialog
-- Settings > Decimal places, Auto: opened a new screen or dialog
-- Settings > About Decimal places: opened a new screen or dialog
-- Settings > Commas in big numbers: changed something on the page
-- Settings > About Commas in big numbers: opened a new screen or dialog
-- Settings > Vibrate on each key: changed something on the page
-- Settings > About Vibrate on each key: opened a new screen or dialog
-- Settings > Scientific keys open: changed something on the page
-- Settings > About Scientific keys open: opened a new screen or dialog
-- Settings > Keep history: changed something on the page
-- Settings > About Keep history: opened a new screen or dialog
+- Settings > Make it yours: opened a new screen or dialog
+- Settings > Accessibility: opened a new screen or dialog
+- Settings > Language and region: opened a new screen or dialog
+- Settings > Your data: opened a new screen or dialog
+- Settings > Privacy and security: opened a new screen or dialog
+- Settings > Advanced: opened a new screen or dialog
+- Settings > Help: opened another app (com.android.chrome)
+- Settings > About: opened a new screen or dialog
 
 ## dark
 
 - dark: main screen: opened ( )
 - dark: tab 4: opened AC
 - dark: tab 1: opened AC
+- dark: tab 2: opened AC
 - dark: tab 3: opened AC
+- dark: tab +: opened AC
 - dark: tab .: opened AC
 - Settings > Numbers and keys, Degrees: opened a new screen or dialog
 - Settings > Make it yours: opened a new screen or dialog
