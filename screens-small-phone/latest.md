@@ -1,15 +1,46 @@
 # screens-small-phone: success
 
-- commit: 8467bfeafdc51b572d316b6b675605f2b3395e29
+- commit: bda52745fab10d70bbe0b6577b31190c7b74cf40
 - ref: calc-0.4
-- run: https://github.com/plentysoftware/plenty-calculator/actions/runs/47531325430
-- time: 2026-12-05T14:56:14Z
+- run: https://github.com/plentysoftware/plenty-calculator/actions/runs/47534341027
+- time: 2026-12-05T15:49:25Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+## light
+
+- Settings > Numbers and keys, Degrees: opened a new screen or dialog
+- Settings > Converter, Currency off: opened a new screen or dialog
+- Settings > Tools, GST 10%, fuel prices: opened a new screen or dialog
+- Settings > Make it yours: opened a new screen or dialog
+- Settings > Accessibility: opened a new screen or dialog
+- Settings > Language and region: opened a new screen or dialog
+
+## dark
+
+- Settings > Numbers and keys, Degrees: opened a new screen or dialog
+- Settings > Converter, Currency off: opened a new screen or dialog
+- Settings > Tools, GST 10%, fuel prices: opened a new screen or dialog
+- Settings > Make it yours: opened a new screen or dialog
+- Settings > Accessibility: opened a new screen or dialog
+- Settings > Language and region: opened a new screen or dialog
+
+## The icon on the home screen
+
+0 problems
+# Calculator check: org.plentysoftware.calculator.debug
+
+/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:193: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  if find(desc="Equals"):
+/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:193: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  if find(desc="Equals"):
+/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:193: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  if find(desc="Equals"):
+/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:193: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  if find(desc="Equals"):
 /home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:193: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
   if find(desc="Equals"):
 /home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:193: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
@@ -75,7 +106,7 @@
 
 ## Scientific: memory and fractions
 
-- PROBLEM: M+ puts 5 in memory and the display shows M
+- ok: M+ puts 5 in memory and the display shows M
 - ok: MR puts 5 into the sum
 - ok: a/b shows 3 ÷ 4 as 3/4
 
@@ -89,45 +120,14 @@
 ## Tools
 
 - ok: Percent and discount opens
-- PROBLEM: Tip and split opens
-- PROBLEM: no mode menu in the top bar (wanted Date maths)
-- PROBLEM: no mode menu in the top bar (wanted Loan and interest)
-- PROBLEM: no mode menu in the top bar (wanted Unit price)
-- PROBLEM: no mode menu in the top bar (wanted Trip fuel cost)
-- PROBLEM: no mode menu in the top bar (wanted Number bases)
-- PROBLEM: no mode menu in the top bar (wanted GST)
-- PROBLEM: no mode menu in the top bar (wanted Basic)
-- PROBLEM: back to Basic from the menu
-- PROBLEM: CRASH:
-```
-tSpecifierParser.<init>(Formatter.java:2778)
-12-05 14:55:44.826 11488 11488 E AndroidRuntime: 	at java.util.Formatter.parse(Formatter.java:2711)
-12-05 14:55:44.826 11488 11488 E AndroidRuntime: 	at java.util.Formatter.format(Formatter.java:2660)
-12-05 14:55:44.826 11488 11488 E AndroidRuntime: 	at java.util.Formatter.format(Formatter.java:2614)
-12-05 14:55:44.826 11488 11488 E AndroidRuntime: 	at java.lang.String.format(String.java:4058)
-12-05 14:55:44.826 11488 11488 E AndroidRuntime: 	at android.content.res.Resources.getString(Resources.java:573)
-12-05 14:55:44.826 11488 11488 E AndroidRuntime: 	at android.content.Context.getString(Context.java:916)
-12-05 14:55:44.826 11488 11488 E AndroidRuntime: 	at org.plentysoftware.calculator.ToolScreens.s(ToolScreens.kt:33)
-12-05 14:55:44.826 11488 11488 E AndroidRuntime: 	at org.plentysoftware.calculator.ToolScreens.split(ToolScreens.kt:180)
-12-05 14:55:44.826 11488 11488 E AndroidRuntime: 	at org.plentysoftware.calculator.ToolScreens.view(ToolScreens.kt:43)
-12-05 14:55:44.826 11488 11488 E AndroidRuntime: 	at org.plentysoftware.calculator.MainActivity.build(MainActivity.kt:186)
-12-05 14:55:44.826 11488 11488 E AndroidRuntime: 	at org.plentysoftware.calculator.MainActivity.switchTo(MainActivity.kt:310)
-12-05 14:55:44.826 11488 11488 E AndroidRuntime: 	at org.plentysoftware.calculator.MainActivity.modeMenu$lambda$2$0(MainActivity.kt:278)
-12-05 14:55:44.826 11488 11488 E AndroidRuntime: 	at org.plentysoftware.calculator.MainActivity.$r8$lambda$sajum1AFtyFnt76rP-lJJtwFGKE(Unknown Source:0)
-12-05 14:55:44.826 11488 11488 E AndroidRuntime: 	at org.plentysoftware.calculator.MainActivity$$ExternalSyntheticLambda37.onClick(D8$$SyntheticClass:0)
-12-05 14:55:44.826 11488 11488 E AndroidRuntime: 	at android.view.View.performClick(View.java:7659)
-12-05 14:55:44.826 11488 11488 E AndroidRuntime: 	at android.view.View.performClickInternal(View.java:7636)
-12-05 14:55:44.826 11488 11488 E AndroidRuntime: 	at android.view.View.-$$Nest$mperformClickInternal(Unknown Source:0)
-12-05 14:55:44.826 11488 11488 E AndroidRuntime: 	at android.view.View$PerformClick.run(View.java:30156)
-12-05 14:55:44.826 11488 11488 E AndroidRuntime: 	at android.os.Handler.handleCallback(Handler.java:958)
-12-05 14:55:44.826 11488 11488 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:99)
-12-05 14:55:44.826 11488 11488 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:205)
-12-05 14:55:44.826 11488 11488 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:294)
-12-05 14:55:44.826 11488 11488 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:8177)
-12-05 14:55:44.826 11488 11488 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
-12-05 14:55:44.826 11488 11488 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
-12-05 14:55:44.826 11488 11488 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
-
-```
-11 problems
+- ok: Tip and split opens
+- ok: Date maths opens
+- PROBLEM: Loan and interest isn't in the mode menu
+- PROBLEM: Unit price isn't in the mode menu
+- PROBLEM: Trip fuel cost isn't in the mode menu
+- PROBLEM: Number bases isn't in the mode menu
+- ok: GST in $110 is $10, $100 before GST (screen: ['$100.00', '$10.00', '$110.00'])
+- ok: back to Basic from the menu
+- ok: no crash
+4 problems
 ```
