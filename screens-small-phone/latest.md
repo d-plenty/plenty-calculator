@@ -1,9 +1,9 @@
 # screens-small-phone: success
 
-- commit: bda52745fab10d70bbe0b6577b31190c7b74cf40
+- commit: 61cbae62c3c83f3b45406e48db17d9aef8a13e22
 - ref: calc-0.4
-- run: https://github.com/plentysoftware/plenty-calculator/actions/runs/47534341027
-- time: 2026-12-05T15:49:25Z
+- run: https://github.com/plentysoftware/plenty-calculator/actions/runs/47540020003
+- time: 2026-12-05T16:44:36Z
 
 ## Errors
 ```
@@ -33,25 +33,25 @@
 0 problems
 # Calculator check: org.plentysoftware.calculator.debug
 
-/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:193: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:201: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
   if find(desc="Equals"):
-/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:193: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:201: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
   if find(desc="Equals"):
-/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:193: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:201: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
   if find(desc="Equals"):
-/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:193: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:201: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
   if find(desc="Equals"):
-/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:193: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:201: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
   if find(desc="Equals"):
-/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:193: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:201: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
   if find(desc="Equals"):
-/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:193: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:201: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
   if find(desc="Equals"):
-/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:193: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:201: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
   if find(desc="Equals"):
-/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:193: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:201: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
   if find(desc="Equals"):
-/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:193: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:201: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
   if find(desc="Equals"):
 
 ## Sums
@@ -78,25 +78,25 @@
 
 ## Killed in the background
 
-/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:193: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:201: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
   if find(desc="Equals"):
-/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:193: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:201: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
   if find(desc="Equals"):
-/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:193: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:201: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
   if find(desc="Equals"):
-/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:193: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:201: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
   if find(desc="Equals"):
-/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:193: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:201: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
   if find(desc="Equals"):
-/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:193: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:201: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
   if find(desc="Equals"):
-/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:193: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:201: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
   if find(desc="Equals"):
-/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:193: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:201: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
   if find(desc="Equals"):
-/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:193: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:201: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
   if find(desc="Equals"):
-/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:193: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+/home/runner/work/plenty-calculator/plenty-calculator/tools/calc_check.py:201: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
   if find(desc="Equals"):
 - ok: the sum is still there after Android closed the app in the background
 
@@ -122,12 +122,12 @@
 - ok: Percent and discount opens
 - ok: Tip and split opens
 - ok: Date maths opens
-- PROBLEM: Loan and interest isn't in the mode menu
-- PROBLEM: Unit price isn't in the mode menu
-- PROBLEM: Trip fuel cost isn't in the mode menu
-- PROBLEM: Number bases isn't in the mode menu
+- ok: Loan and interest opens
+- ok: Unit price opens
+- ok: Trip fuel cost opens
+- ok: Number bases opens
 - ok: GST in $110 is $10, $100 before GST (screen: ['$100.00', '$10.00', '$110.00'])
 - ok: back to Basic from the menu
 - ok: no crash
-4 problems
+0 problems
 ```

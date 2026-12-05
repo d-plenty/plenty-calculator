@@ -2,10 +2,7 @@
 
 ## Problems
 
-- Loan and interest isn't in the mode menu
-- Unit price isn't in the mode menu
-- Trip fuel cost isn't in the mode menu
-- Number bases isn't in the mode menu
+None found.
 
 
 ## Sums
@@ -56,10 +53,10 @@
 - ok: Percent and discount opens
 - ok: Tip and split opens
 - ok: Date maths opens
-- PROBLEM: Loan and interest isn't in the mode menu
-- PROBLEM: Unit price isn't in the mode menu
-- PROBLEM: Trip fuel cost isn't in the mode menu
-- PROBLEM: Number bases isn't in the mode menu
+- ok: Loan and interest opens
+- ok: Unit price opens
+- ok: Trip fuel cost opens
+- ok: Number bases opens
 - ok: GST in $110 is $10, $100 before GST (screen: ['$100.00', '$10.00', '$110.00'])
 - ok: back to Basic from the menu
 - ok: no crash
