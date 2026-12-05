@@ -2,27 +2,20 @@
 
 ## Problems
 
-- answers as you type: 200 + 10% shows = 220 before Equals
-- 200 + 10% = 220
-- history shows the sums just worked out
-- Trip fuel cost isn't in the mode menu
-- no mode menu in the top bar (wanted Number bases)
-- no mode menu in the top bar (wanted GST)
-- no mode menu in the top bar (wanted Basic)
-- back to Basic from the menu
+None found.
 
 
 ## Sums
 
-- PROBLEM: answers as you type: 200 + 10% shows = 220 before Equals
-- PROBLEM: 200 + 10% = 220
+- ok: answers as you type: 200 + 10% shows = 220 before Equals
+- ok: 200 + 10% = 220
 - ok: 0.1 + 0.2 = 0.3
 - ok: carrying on from the answer reads "0.3 +" (screen: ['Earlier: 0.1 + 0.2 = 0.3', '0.3 +'])
 - ok: 1 ÷ 0 says it can't divide by 0
 
 ## History
 
-- PROBLEM: history shows the sums just worked out
+- ok: history shows the sums just worked out
 
 ## Turned on its side mid-sum
 
@@ -62,9 +55,8 @@
 - ok: Date maths opens
 - ok: Loan and interest opens
 - ok: Unit price opens
-- PROBLEM: Trip fuel cost isn't in the mode menu
-- PROBLEM: no mode menu in the top bar (wanted Number bases)
-- PROBLEM: no mode menu in the top bar (wanted GST)
-- PROBLEM: no mode menu in the top bar (wanted Basic)
-- PROBLEM: back to Basic from the menu
+- ok: Trip fuel cost opens
+- ok: Number bases opens
+- ok: GST in $110 is $10, $100 before GST (screen: ['$100.00', '$10.00', '$110.00'])
+- ok: back to Basic from the menu
 - ok: no crash
