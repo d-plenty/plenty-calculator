@@ -2,7 +2,46 @@
 
 ## Problems
 
-None found.
+- Tip and split opens
+- no mode menu in the top bar (wanted Date maths)
+- no mode menu in the top bar (wanted Loan and interest)
+- no mode menu in the top bar (wanted Unit price)
+- no mode menu in the top bar (wanted Trip fuel cost)
+- no mode menu in the top bar (wanted Number bases)
+- no mode menu in the top bar (wanted GST)
+- no mode menu in the top bar (wanted Basic)
+- back to Basic from the menu
+- CRASH:
+```
+tSpecifierParser.<init>(Formatter.java:2778)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at java.util.Formatter.parse(Formatter.java:2711)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at java.util.Formatter.format(Formatter.java:2660)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at java.util.Formatter.format(Formatter.java:2614)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at java.lang.String.format(String.java:4058)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at android.content.res.Resources.getString(Resources.java:573)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at android.content.Context.getString(Context.java:916)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at org.plentysoftware.calculator.ToolScreens.s(ToolScreens.kt:33)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at org.plentysoftware.calculator.ToolScreens.split(ToolScreens.kt:180)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at org.plentysoftware.calculator.ToolScreens.view(ToolScreens.kt:43)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at org.plentysoftware.calculator.MainActivity.build(MainActivity.kt:186)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at org.plentysoftware.calculator.MainActivity.switchTo(MainActivity.kt:310)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at org.plentysoftware.calculator.MainActivity.modeMenu$lambda$2$0(MainActivity.kt:278)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at org.plentysoftware.calculator.MainActivity.$r8$lambda$sajum1AFtyFnt76rP-lJJtwFGKE(Unknown Source:0)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at org.plentysoftware.calculator.MainActivity$$ExternalSyntheticLambda37.onClick(D8$$SyntheticClass:0)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at android.view.View.performClick(View.java:7659)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at android.view.View.performClickInternal(View.java:7636)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at android.view.View.-$$Nest$mperformClickInternal(Unknown Source:0)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at android.view.View$PerformClick.run(View.java:30156)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at android.os.Handler.handleCallback(Handler.java:958)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:205)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:294)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:8177)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+
+```
 
 
 ## Sums
@@ -34,4 +73,60 @@ None found.
 ## A very long sum
 
 - ok: still working after 320 key presses
-- ok: no crash
+
+## Scientific: memory and fractions
+
+- ok: M+ puts 5 in memory and the display shows M
+- ok: MR puts 5 into the sum
+- ok: a/b shows 3 ÷ 4 as 3/4
+
+## Converter
+
+- ok: 25.4 cm is 10 in (screen: ['25.4', '10', '7', '8'])
+- ok: typing 1 in the inch box shows 2.54 cm
+- ok: currency asks before going online
+- ok: Keep off keeps currency off
+
+## Tools
+
+- ok: Percent and discount opens
+- PROBLEM: Tip and split opens
+- PROBLEM: no mode menu in the top bar (wanted Date maths)
+- PROBLEM: no mode menu in the top bar (wanted Loan and interest)
+- PROBLEM: no mode menu in the top bar (wanted Unit price)
+- PROBLEM: no mode menu in the top bar (wanted Trip fuel cost)
+- PROBLEM: no mode menu in the top bar (wanted Number bases)
+- PROBLEM: no mode menu in the top bar (wanted GST)
+- PROBLEM: no mode menu in the top bar (wanted Basic)
+- PROBLEM: back to Basic from the menu
+- PROBLEM: CRASH:
+```
+tSpecifierParser.<init>(Formatter.java:2778)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at java.util.Formatter.parse(Formatter.java:2711)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at java.util.Formatter.format(Formatter.java:2660)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at java.util.Formatter.format(Formatter.java:2614)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at java.lang.String.format(String.java:4058)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at android.content.res.Resources.getString(Resources.java:573)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at android.content.Context.getString(Context.java:916)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at org.plentysoftware.calculator.ToolScreens.s(ToolScreens.kt:33)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at org.plentysoftware.calculator.ToolScreens.split(ToolScreens.kt:180)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at org.plentysoftware.calculator.ToolScreens.view(ToolScreens.kt:43)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at org.plentysoftware.calculator.MainActivity.build(MainActivity.kt:186)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at org.plentysoftware.calculator.MainActivity.switchTo(MainActivity.kt:310)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at org.plentysoftware.calculator.MainActivity.modeMenu$lambda$2$0(MainActivity.kt:278)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at org.plentysoftware.calculator.MainActivity.$r8$lambda$sajum1AFtyFnt76rP-lJJtwFGKE(Unknown Source:0)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at org.plentysoftware.calculator.MainActivity$$ExternalSyntheticLambda37.onClick(D8$$SyntheticClass:0)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at android.view.View.performClick(View.java:7659)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at android.view.View.performClickInternal(View.java:7636)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at android.view.View.-$$Nest$mperformClickInternal(Unknown Source:0)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at android.view.View$PerformClick.run(View.java:30156)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at android.os.Handler.handleCallback(Handler.java:958)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:205)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:294)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:8177)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+12-05 15:00:14.024 18213 18213 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+
+```
