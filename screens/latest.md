@@ -1,9 +1,9 @@
 # screens: success
 
-- commit: 8467bfeafdc51b572d316b6b675605f2b3395e29
+- commit: bda52745fab10d70bbe0b6577b31190c7b74cf40
 - ref: calc-0.4
-- run: https://github.com/plentysoftware/plenty-calculator/actions/runs/47531325430
-- time: 2026-12-05T15:00:40Z
+- run: https://github.com/plentysoftware/plenty-calculator/actions/runs/47534341027
+- time: 2026-12-05T15:49:51Z
 
 ## Errors
 ```
@@ -60,9 +60,9 @@ w: file:///home/runner/work/plenty-calculator/plenty-calculator/plenty-apps/comm
 > Task :plenty-apps:commons:bundleLibRuntimeToDirDebug
 
 > Task :app:compileFossDebugKotlin
-w: file:///home/runner/work/plenty-calculator/plenty-calculator/app/src/main/kotlin/org/plentysoftware/calculator/MainActivity.kt:311:26 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calculator/plenty-calculator/app/src/main/kotlin/org/plentysoftware/calculator/MainActivity.kt:312:26 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-calculator/plenty-calculator/app/src/main/kotlin/org/plentysoftware/calculator/MainActivity.kt:798:20 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-calculator/plenty-calculator/app/src/main/kotlin/org/plentysoftware/calculator/ToolScreens.kt:87:19 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-calculator/plenty-calculator/app/src/main/kotlin/org/plentysoftware/calculator/ToolScreens.kt:88:19 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
 
 > Task :app:compileFossDebugJavaWithJavac
 > Task :app:compressFossDebugJavaRes
@@ -73,7 +73,7 @@ w: file:///home/runner/work/plenty-calculator/plenty-calculator/app/src/main/kot
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796481324441.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796484284659.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-calculator/plenty-calculator/build/reports/problems/problems-report.html
 
@@ -83,7 +83,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 2m 22s
+BUILD SUCCESSFUL in 1m 53s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 
@@ -105,7 +105,7 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 - Settings > Privacy and security: opened a new screen or dialog
 - Settings > Advanced: opened a new screen or dialog
 - Settings > Help: opened another app (com.android.chrome)
-- Settings > About: opened another app (com.google.android.apps.nexuslauncher)
+- Settings > About: opened a new screen or dialog
 
 ## dark
 
