@@ -74,47 +74,53 @@ dark: first open 2
 ![dark: first open 3](shots/017-dark-first-open-3.png)  
 dark: first open 3
 
-![dark: main screen](shots/018-dark-main-screen.png)  
+![dark: first open 4](shots/018-dark-first-open-4.png)  
+dark: first open 4
+
+![dark: first open 5](shots/019-dark-first-open-5.png)  
+dark: first open 5
+
+![dark: first open 6](shots/020-dark-first-open-6.png)  
+dark: first open 6
+
+![dark: first open 7](shots/021-dark-first-open-7.png)  
+dark: first open 7
+
+![dark: first open 8](shots/022-dark-first-open-8.png)  
+dark: first open 8
+
+![dark: main screen](shots/023-dark-main-screen.png)  
 dark: main screen
 
-![dark: top bar Basic. Tap to switch to the converter or a tool.](shots/019-dark-top-bar-basic-tap-to-switch-to-the-converter-or-a-tool.png)  
-dark: top bar Basic. Tap to switch to the converter or a tool.
-
-![dark: top bar History](shots/020-dark-top-bar-history.png)  
-dark: top bar History
-
-![dark: top bar ( )](shots/021-dark-top-bar.png)  
-dark: top bar ( )
-
-![dark: settings](shots/022-dark-settings.png)  
+![dark: settings](shots/024-dark-settings.png)  
 dark: settings
 
-![Settings > Numbers and keys, Degrees](shots/023-settings-numbers-and-keys-degrees.png)  
+![Settings > Numbers and keys, Degrees](shots/025-settings-numbers-and-keys-degrees.png)  
 Settings > Numbers and keys, Degrees
 
 - Settings > Numbers and keys, Degrees: opened a new screen or dialog
 
-![Settings > Converter, Currency off](shots/024-settings-converter-currency-off.png)  
+![Settings > Converter, Currency off](shots/026-settings-converter-currency-off.png)  
 Settings > Converter, Currency off
 
 - Settings > Converter, Currency off: opened a new screen or dialog
 
-![Settings > Tools, GST 10%, fuel prices](shots/025-settings-tools-gst-10-fuel-prices.png)  
+![Settings > Tools, GST 10%, fuel prices](shots/027-settings-tools-gst-10-fuel-prices.png)  
 Settings > Tools, GST 10%, fuel prices
 
 - Settings > Tools, GST 10%, fuel prices: opened a new screen or dialog
 
-![Settings > Make it yours](shots/026-settings-make-it-yours.png)  
+![Settings > Make it yours](shots/028-settings-make-it-yours.png)  
 Settings > Make it yours
 
 - Settings > Make it yours: opened a new screen or dialog
 
-![Settings > Accessibility](shots/027-settings-accessibility.png)  
+![Settings > Accessibility](shots/029-settings-accessibility.png)  
 Settings > Accessibility
 
 - Settings > Accessibility: opened a new screen or dialog
 
-![Settings > Language and region](shots/028-settings-language-and-region.png)  
+![Settings > Language and region](shots/030-settings-language-and-region.png)  
 Settings > Language and region
 
 - Settings > Language and region: opened a new screen or dialog
@@ -123,5 +129,5 @@ Settings > Language and region
 ## The icon on the home screen
 
 
-![app drawer](shots/029-app-drawer.png)  
+![app drawer](shots/031-app-drawer.png)  
 app drawer
