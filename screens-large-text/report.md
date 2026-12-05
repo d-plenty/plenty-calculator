@@ -180,189 +180,186 @@ Settings > Advanced
 
 - Settings > Help: opened another app (com.android.chrome)
 
-![Settings > About](shots/048-settings-about.png)  
-Settings > About
-
-- Settings > About: opened a new screen or dialog
+- Settings > About: opened another app (com.google.android.apps.nexuslauncher)
 
 
 ## dark
 
 
-![dark: first open 1](shots/049-dark-first-open-1.png)  
+![dark: first open 1](shots/048-dark-first-open-1.png)  
 dark: first open 1
 
-![dark: first open 2](shots/050-dark-first-open-2.png)  
+![dark: first open 2](shots/049-dark-first-open-2.png)  
 dark: first open 2
 
-![dark: first open 3](shots/051-dark-first-open-3.png)  
+![dark: first open 3](shots/050-dark-first-open-3.png)  
 dark: first open 3
 
-![dark: main screen](shots/052-dark-main-screen.png)  
+![dark: main screen](shots/051-dark-main-screen.png)  
 dark: main screen
 
-![dark: main screen: ( )](shots/053-dark-main-screen.png)  
+![dark: main screen: ( )](shots/052-dark-main-screen.png)  
 dark: main screen: ( )
 
 - dark: main screen: opened ( )
 
-![dark: main screen: ( ) > Basic. Tap to switch to the converter or a tool. (changed)](shots/054-dark-main-screen-basic-tap-to-switch-to-the-converter-or-a-t.png)  
+![dark: main screen: ( ) > Basic. Tap to switch to the converter or a tool. (changed)](shots/053-dark-main-screen-basic-tap-to-switch-to-the-converter-or-a-t.png)  
 dark: main screen: ( ) > Basic. Tap to switch to the converter or a tool. (changed)
 
-![dark: main screen: ( ) > History (changed)](shots/055-dark-main-screen-history-changed.png)  
+![dark: main screen: ( ) > History (changed)](shots/054-dark-main-screen-history-changed.png)  
 dark: main screen: ( ) > History (changed)
 
-![dark: main screen: ( ) > Settings](shots/056-dark-main-screen-settings.png)  
+![dark: main screen: ( ) > Settings](shots/055-dark-main-screen-settings.png)  
 dark: main screen: ( ) > Settings
 
-![dark: tab 1](shots/057-dark-tab-1.png)  
+![dark: tab 1](shots/056-dark-tab-1.png)  
 dark: tab 1
 
-![dark: tab 1: AC](shots/058-dark-tab-1-ac.png)  
+![dark: tab 1: AC](shots/057-dark-tab-1-ac.png)  
 dark: tab 1: AC
 
 - dark: tab 1: opened AC
 
-![dark: tab 1: AC > Basic. Tap to switch to the converter or a tool. (changed)](shots/059-dark-tab-1-ac-basic-tap-to-switch-to-the-converter-or-a-tool.png)  
+![dark: tab 1: AC > Basic. Tap to switch to the converter or a tool. (changed)](shots/058-dark-tab-1-ac-basic-tap-to-switch-to-the-converter-or-a-tool.png)  
 dark: tab 1: AC > Basic. Tap to switch to the converter or a tool. (changed)
 
-![dark: tab 1: AC > History (changed)](shots/060-dark-tab-1-ac-history-changed.png)  
+![dark: tab 1: AC > History (changed)](shots/059-dark-tab-1-ac-history-changed.png)  
 dark: tab 1: AC > History (changed)
 
-![dark: tab 1: AC > Settings](shots/061-dark-tab-1-ac-settings.png)  
+![dark: tab 1: AC > Settings](shots/060-dark-tab-1-ac-settings.png)  
 dark: tab 1: AC > Settings
 
-![dark: tab 2](shots/062-dark-tab-2.png)  
+![dark: tab 2](shots/061-dark-tab-2.png)  
 dark: tab 2
 
-![dark: tab 2: AC](shots/063-dark-tab-2-ac.png)  
+![dark: tab 2: AC](shots/062-dark-tab-2-ac.png)  
 dark: tab 2: AC
 
 - dark: tab 2: opened AC
 
-![dark: tab 2: AC > Basic. Tap to switch to the converter or a tool. (changed)](shots/064-dark-tab-2-ac-basic-tap-to-switch-to-the-converter-or-a-tool.png)  
+![dark: tab 2: AC > Basic. Tap to switch to the converter or a tool. (changed)](shots/063-dark-tab-2-ac-basic-tap-to-switch-to-the-converter-or-a-tool.png)  
 dark: tab 2: AC > Basic. Tap to switch to the converter or a tool. (changed)
 
-![dark: tab 2: AC > History (changed)](shots/065-dark-tab-2-ac-history-changed.png)  
+![dark: tab 2: AC > History (changed)](shots/064-dark-tab-2-ac-history-changed.png)  
 dark: tab 2: AC > History (changed)
 
-![dark: tab 2: AC > Settings](shots/066-dark-tab-2-ac-settings.png)  
+![dark: tab 2: AC > Settings](shots/065-dark-tab-2-ac-settings.png)  
 dark: tab 2: AC > Settings
 
-![dark: tab 3](shots/067-dark-tab-3.png)  
+![dark: tab 3](shots/066-dark-tab-3.png)  
 dark: tab 3
 
-![dark: tab 3: AC](shots/068-dark-tab-3-ac.png)  
+![dark: tab 3: AC](shots/067-dark-tab-3-ac.png)  
 dark: tab 3: AC
 
 - dark: tab 3: opened AC
 
-![dark: tab 3: AC > Basic. Tap to switch to the converter or a tool. (changed)](shots/069-dark-tab-3-ac-basic-tap-to-switch-to-the-converter-or-a-tool.png)  
+![dark: tab 3: AC > Basic. Tap to switch to the converter or a tool. (changed)](shots/068-dark-tab-3-ac-basic-tap-to-switch-to-the-converter-or-a-tool.png)  
 dark: tab 3: AC > Basic. Tap to switch to the converter or a tool. (changed)
 
-![dark: tab 3: AC > History (changed)](shots/070-dark-tab-3-ac-history-changed.png)  
+![dark: tab 3: AC > History (changed)](shots/069-dark-tab-3-ac-history-changed.png)  
 dark: tab 3: AC > History (changed)
 
-![dark: tab 3: AC > Settings](shots/071-dark-tab-3-ac-settings.png)  
+![dark: tab 3: AC > Settings](shots/070-dark-tab-3-ac-settings.png)  
 dark: tab 3: AC > Settings
 
-![dark: tab +](shots/072-dark-tab.png)  
+![dark: tab +](shots/071-dark-tab.png)  
 dark: tab +
 
-![dark: tab +: AC](shots/073-dark-tab-ac.png)  
+![dark: tab +: AC](shots/072-dark-tab-ac.png)  
 dark: tab +: AC
 
 - dark: tab +: opened AC
 
-![dark: tab +: AC > Basic. Tap to switch to the converter or a tool. (changed)](shots/074-dark-tab-ac-basic-tap-to-switch-to-the-converter-or-a-tool-c.png)  
+![dark: tab +: AC > Basic. Tap to switch to the converter or a tool. (changed)](shots/073-dark-tab-ac-basic-tap-to-switch-to-the-converter-or-a-tool-c.png)  
 dark: tab +: AC > Basic. Tap to switch to the converter or a tool. (changed)
 
-![dark: tab +: AC > History (changed)](shots/075-dark-tab-ac-history-changed.png)  
+![dark: tab +: AC > History (changed)](shots/074-dark-tab-ac-history-changed.png)  
 dark: tab +: AC > History (changed)
 
-![dark: tab +: AC > Settings](shots/076-dark-tab-ac-settings.png)  
+![dark: tab +: AC > Settings](shots/075-dark-tab-ac-settings.png)  
 dark: tab +: AC > Settings
 
-![dark: tab 0](shots/077-dark-tab-0.png)  
+![dark: tab 0](shots/076-dark-tab-0.png)  
 dark: tab 0
 
-![dark: tab .](shots/078-dark-tab.png)  
+![dark: tab .](shots/077-dark-tab.png)  
 dark: tab .
 
-![dark: tab .: AC](shots/079-dark-tab-ac.png)  
+![dark: tab .: AC](shots/078-dark-tab-ac.png)  
 dark: tab .: AC
 
 - dark: tab .: opened AC
 
-![dark: tab .: AC > Basic. Tap to switch to the converter or a tool. (changed)](shots/080-dark-tab-ac-basic-tap-to-switch-to-the-converter-or-a-tool-c.png)  
+![dark: tab .: AC > Basic. Tap to switch to the converter or a tool. (changed)](shots/079-dark-tab-ac-basic-tap-to-switch-to-the-converter-or-a-tool-c.png)  
 dark: tab .: AC > Basic. Tap to switch to the converter or a tool. (changed)
 
-![dark: tab .: AC > History (changed)](shots/081-dark-tab-ac-history-changed.png)  
+![dark: tab .: AC > History (changed)](shots/080-dark-tab-ac-history-changed.png)  
 dark: tab .: AC > History (changed)
 
-![dark: tab .: AC > Settings](shots/082-dark-tab-ac-settings.png)  
+![dark: tab .: AC > Settings](shots/081-dark-tab-ac-settings.png)  
 dark: tab .: AC > Settings
 
-![dark: tab =](shots/083-dark-tab.png)  
+![dark: tab =](shots/082-dark-tab.png)  
 dark: tab =
 
-![dark: top bar Basic. Tap to switch to the converter or a tool.](shots/084-dark-top-bar-basic-tap-to-switch-to-the-converter-or-a-tool.png)  
+![dark: top bar Basic. Tap to switch to the converter or a tool.](shots/083-dark-top-bar-basic-tap-to-switch-to-the-converter-or-a-tool.png)  
 dark: top bar Basic. Tap to switch to the converter or a tool.
 
-![dark: top bar History](shots/085-dark-top-bar-history.png)  
+![dark: top bar History](shots/084-dark-top-bar-history.png)  
 dark: top bar History
 
-![dark: settings](shots/086-dark-settings.png)  
+![dark: settings](shots/085-dark-settings.png)  
 dark: settings
 
-![Settings > Numbers and keys, Degrees](shots/087-settings-numbers-and-keys-degrees.png)  
+![Settings > Numbers and keys, Degrees](shots/086-settings-numbers-and-keys-degrees.png)  
 Settings > Numbers and keys, Degrees
 
 - Settings > Numbers and keys, Degrees: opened a new screen or dialog
 
-![Settings > Converter, Currency off](shots/088-settings-converter-currency-off.png)  
+![Settings > Converter, Currency off](shots/087-settings-converter-currency-off.png)  
 Settings > Converter, Currency off
 
 - Settings > Converter, Currency off: opened a new screen or dialog
 
-![Settings > Tools, GST 10%, fuel prices](shots/089-settings-tools-gst-10-fuel-prices.png)  
+![Settings > Tools, GST 10%, fuel prices](shots/088-settings-tools-gst-10-fuel-prices.png)  
 Settings > Tools, GST 10%, fuel prices
 
 - Settings > Tools, GST 10%, fuel prices: opened a new screen or dialog
 
-![Settings > Make it yours](shots/090-settings-make-it-yours.png)  
+![Settings > Make it yours](shots/089-settings-make-it-yours.png)  
 Settings > Make it yours
 
 - Settings > Make it yours: opened a new screen or dialog
 
-![Settings > Accessibility](shots/091-settings-accessibility.png)  
+![Settings > Accessibility](shots/090-settings-accessibility.png)  
 Settings > Accessibility
 
 - Settings > Accessibility: opened a new screen or dialog
 
-![Settings > Language and region](shots/092-settings-language-and-region.png)  
+![Settings > Language and region](shots/091-settings-language-and-region.png)  
 Settings > Language and region
 
 - Settings > Language and region: opened a new screen or dialog
 
-![Settings > Your data](shots/093-settings-your-data.png)  
+![Settings > Your data](shots/092-settings-your-data.png)  
 Settings > Your data
 
 - Settings > Your data: opened a new screen or dialog
 
-![Settings > Privacy and security](shots/094-settings-privacy-and-security.png)  
+![Settings > Privacy and security](shots/093-settings-privacy-and-security.png)  
 Settings > Privacy and security
 
 - Settings > Privacy and security: opened a new screen or dialog
 
-![Settings > Advanced](shots/095-settings-advanced.png)  
+![Settings > Advanced](shots/094-settings-advanced.png)  
 Settings > Advanced
 
 - Settings > Advanced: opened a new screen or dialog
 
 - Settings > Help: opened another app (com.android.chrome)
 
-![Settings > About](shots/096-settings-about.png)  
+![Settings > About](shots/095-settings-about.png)  
 Settings > About
 
 - Settings > About: opened a new screen or dialog
@@ -371,5 +368,5 @@ Settings > About
 ## The icon on the home screen
 
 
-![app drawer](shots/097-app-drawer.png)  
+![app drawer](shots/096-app-drawer.png)  
 app drawer
