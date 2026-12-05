@@ -2,20 +2,27 @@
 
 ## Problems
 
-None found.
+- answers as you type: 200 + 10% shows = 220 before Equals
+- 200 + 10% = 220
+- history shows the sums just worked out
+- Trip fuel cost isn't in the mode menu
+- no mode menu in the top bar (wanted Number bases)
+- no mode menu in the top bar (wanted GST)
+- no mode menu in the top bar (wanted Basic)
+- back to Basic from the menu
 
 
 ## Sums
 
-- ok: answers as you type: 200 + 10% shows = 220 before Equals
-- ok: 200 + 10% = 220
+- PROBLEM: answers as you type: 200 + 10% shows = 220 before Equals
+- PROBLEM: 200 + 10% = 220
 - ok: 0.1 + 0.2 = 0.3
 - ok: carrying on from the answer reads "0.3 +" (screen: ['Earlier: 0.1 + 0.2 = 0.3', '0.3 +'])
 - ok: 1 ÷ 0 says it can't divide by 0
 
 ## History
 
-- ok: history shows the sums just worked out
+- PROBLEM: history shows the sums just worked out
 
 ## Turned on its side mid-sum
 
@@ -34,4 +41,30 @@ None found.
 ## A very long sum
 
 - ok: still working after 320 key presses
+
+## Scientific: memory and fractions
+
+- ok: M+ puts 5 in memory and the display shows M
+- ok: MR puts 5 into the sum
+- ok: a/b shows 3 ÷ 4 as 3/4
+
+## Converter
+
+- ok: 25.4 cm is 10 in (screen: ['25.4', '10', '7', '8'])
+- ok: typing 1 in the inch box shows 2.54 cm
+- ok: currency asks before going online
+- ok: Keep off keeps currency off
+
+## Tools
+
+- ok: Percent and discount opens
+- ok: Tip and split opens
+- ok: Date maths opens
+- ok: Loan and interest opens
+- ok: Unit price opens
+- PROBLEM: Trip fuel cost isn't in the mode menu
+- PROBLEM: no mode menu in the top bar (wanted Number bases)
+- PROBLEM: no mode menu in the top bar (wanted GST)
+- PROBLEM: no mode menu in the top bar (wanted Basic)
+- PROBLEM: back to Basic from the menu
 - ok: no crash
